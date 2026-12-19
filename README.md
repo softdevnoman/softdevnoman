@@ -1,16 +1,78 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**softdevnoman/softdevnoman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Noman%20Saeed&fontSize=46&fontColor=ffffff&animation=fadeIn&desc=Full%20Stack%20Developer%20%7C%20Laravel%20%E2%80%A2%20React%20%E2%80%A2%20Vue%20%7C%20AI%2FML&descSize=17&descAlignY=63&fontAlignY=38" width="100%" alt="Noman Saeed — Full Stack Developer" />
 
-Here are some ideas to get you started:
+<a href="https://github.com/softdevnoman">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+AI-powered+SaaS+products;Multi-tenant+VoIP+%26+telephony+systems;Laravel+APIs+%2B+React%2FVue+frontends;Working+with+AI%2FML+and+Python" alt="Typing animation" />
+</a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br/>
+
+<img src="https://img.shields.io/badge/Sargodha%2C_Pakistan-0f2027?style=for-the-badge&logo=googlemaps&logoColor=38BDF8" alt="Sargodha, Pakistan" />
+<img src="https://img.shields.io/badge/Open_to-Full_Stack_Roles-2c5364?style=for-the-badge&logo=briefcase&logoColor=white" alt="Open to Full Stack roles" />
+<a href="https://www.instagram.com/devnoman_"><img src="https://img.shields.io/badge/Instagram-%40devnoman_-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @devnoman_" /></a>
+<a href="https://www.kaggle.com/nomansaeed130"><img src="https://img.shields.io/badge/Kaggle-nomansaeed130-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle nomansaeed130" /></a>
+
+</div>
+
+## 👋 About Me
+
+- 💻 **Full Stack Developer** with **2+ years** of experience building production SaaS products
+- ☎️ Built **AWT Phone**, a multi-tenant cloud telephony platform with WebRTC calling, SMS, team chat, and smart IVR routing
+- 🤖 Working with **AI/ML** — from AI-powered product features to machine learning models in Python
+- 🧩 I enjoy turning complex business workflows into clean, scalable web applications
+- 💬 Ask me about **Laravel, React, Vue, REST APIs, VoIP/WebRTC, and AI integrations**
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+**Core Development**
+
+<img src="https://skillicons.dev/icons?i=php,laravel,react,vue,js,html,css,tailwind,mysql&theme=dark&perline=9" alt="PHP, Laravel, React, Vue, JavaScript, HTML, CSS, Tailwind, MySQL" />
+
+**AI, Mobile & Tools**
+
+<img src="https://skillicons.dev/icons?i=python,sklearn,flutter,git,github,vscode,postman&theme=dark&perline=7" alt="Python, scikit-learn, Flutter, Git, GitHub, VS Code, Postman" />
+
+</div>
+
+## 🚀 Featured Projects
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **[AWT Phone](https://github.com/softdevnoman/AWT-Phone)** | Multi-tenant cloud telephony SaaS replacing legacy PBX systems — browser WebRTC calling, two-way SMS, team chat, and smart IVR routing | Laravel · Telnyx · Flutter · WebRTC · Stripe |
+| **[Piko AI](https://github.com/softdevnoman/Piko-AI)** | AI study buddy for Chrome — highlight a question or tricky passage and get a hint or step-by-step explanation right on the page | JavaScript · Chrome Extension · AI |
+| **[News Category Classifier](https://github.com/softdevnoman/category-classifier)** | Machine learning model that classifies news titles into categories, evaluated with macro-F1 and class-balancing comparisons | Python · scikit-learn · TF-IDF · Linear SVM |
+
+<div align="center">
+
+<a href="https://github.com/softdevnoman/AWT-Phone"><img src="https://github-readme-stats.vercel.app/api/pin/?username=softdevnoman&repo=AWT-Phone&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="AWT Phone repository card" /></a>
+<a href="https://github.com/softdevnoman/Piko-AI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=softdevnoman&repo=Piko-AI&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Piko AI repository card" /></a>
+
+</div>
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=softdevnoman&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38BDF8&icon_color=38BDF8&text_color=c9d1d9" alt="Noman's GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=softdevnoman&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38BDF8&text_color=c9d1d9" alt="Most used languages" />
+
+</div>
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://www.instagram.com/devnoman_"><img src="https://img.shields.io/badge/Instagram-%40devnoman_-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://www.kaggle.com/nomansaeed130"><img src="https://img.shields.io/badge/Kaggle-nomansaeed130-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+<a href="https://github.com/softdevnoman"><img src="https://img.shields.io/badge/GitHub-softdevnoman-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+
+<br/><br/>
+
+**Build. Ship. Learn. Repeat.** 🚀
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" alt="" />
+
+</div>
