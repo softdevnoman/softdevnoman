@@ -11,7 +11,6 @@
 <img src="https://img.shields.io/badge/Sargodha%2C_Pakistan-0f2027?style=for-the-badge&logo=googlemaps&logoColor=38BDF8" alt="Sargodha, Pakistan" />
 <img src="https://img.shields.io/badge/Open_to-Full_Stack_Roles-2c5364?style=for-the-badge&logo=briefcase&logoColor=white" alt="Open to Full Stack roles" />
 <a href="https://www.instagram.com/devnoman_"><img src="https://img.shields.io/badge/Instagram-%40devnoman_-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @devnoman_" /></a>
-<a href="https://www.kaggle.com/nomansaeed130"><img src="https://img.shields.io/badge/Kaggle-nomansaeed130-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle nomansaeed130" /></a>
 
 </div>
 
@@ -56,8 +55,8 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=softdevnoman&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38BDF8&icon_color=38BDF8&text_color=c9d1d9" alt="Noman's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=softdevnoman&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38BDF8&text_color=c9d1d9" alt="Most used languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=softdevnoman&show_icons=true&hide_rank=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38BDF8&icon_color=38BDF8&text_color=c9d1d9" alt="Noman's GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=softdevnoman&layout=compact&langs_count=5&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38BDF8&text_color=c9d1d9" alt="Most used languages" />
 
 </div>
 
