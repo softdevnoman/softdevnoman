@@ -17,7 +17,7 @@
 ## 👋 About Me
 
 - 💻 **Full Stack Developer** with **2+ years** of experience building production SaaS products
-- ☎️ Built **AWT Phone**, a multi-tenant cloud telephony platform with WebRTC calling, SMS, team chat, and smart IVR routing
+- ☎️ Built **AWT Phone**, an AI-powered multi-tenant cloud telephony platform with an **AI receptionist**, automated call transcription, WebRTC calling, SMS, team chat, and smart IVR routing
 - 🤖 Working with **AI/ML** — from AI-powered product features to machine learning and deep learning models in Python
 - 📊 Recent AI/ML work spans **clustering, anomaly detection, NLP, CNN image classification, RNN forecasting, and computer-vision fundamentals**
 - 🧩 I enjoy turning complex business workflows into clean, scalable web applications
