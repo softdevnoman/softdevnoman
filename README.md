@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Noman%20Saeed&fontSize=46&fontColor=ffffff&animation=fadeIn&desc=Full%20Stack%20Developer%20%7C%20Laravel%20%E2%80%A2%20React%20%E2%80%A2%20Vue%20%7C%20AI%2FML&descSize=17&descAlignY=63&fontAlignY=38" width="100%" alt="Noman Saeed — Full Stack Developer" />
 
 <a href="https://github.com/softdevnoman">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+AI-powered+SaaS+products;Multi-tenant+VoIP+%26+telephony+systems;Laravel+APIs+%2B+React%2FVue+frontends;Machine+learning+with+Python+%26+TensorFlow;Clustering+%E2%80%A2+CNNs+%E2%80%A2+RNNs+%E2%80%A2+NLP" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+AI-powered+SaaS+products;CRM+lead+automation+%26+integrations;Multi-tenant+VoIP+%26+telephony+systems;Laravel+APIs+%2B+React%2FVue+frontends;Machine+learning+with+Python+%26+TensorFlow;Clustering+%E2%80%A2+CNNs+%E2%80%A2+RNNs+%E2%80%A2+NLP" alt="Typing animation" />
 </a>
 
 <br/>
@@ -18,10 +18,28 @@
 
 - 💻 **Full Stack Developer** with **2+ years** of experience building production SaaS products
 - ☎️ Built **AWT Phone**, an AI-powered multi-tenant cloud telephony platform with an **AI receptionist**, automated call transcription, WebRTC calling, SMS, team chat, and smart IVR routing
+- 🎯 Built **CRM lead-generation and sales-automation workflows** integrating Meta Ads, Google Ads, Reddit, Instagram, and other lead sources
 - 🤖 Working with **AI/ML** — from AI-powered product features to machine learning and deep learning models in Python
 - 📊 Recent AI/ML work spans **clustering, anomaly detection, NLP, CNN image classification, RNN forecasting, and computer-vision fundamentals**
 - 🧩 I enjoy turning complex business workflows into clean, scalable web applications
-- 💬 Ask me about **Laravel, React, Vue, REST APIs, VoIP/WebRTC, Python, scikit-learn, TensorFlow, and AI integrations**
+- 💬 Ask me about **Laravel, React, Vue, REST APIs, CRM automation, VoIP/WebRTC, Python, scikit-learn, TensorFlow, and AI integrations**
+
+## 💼 Professional Experience
+
+### CRM, Lead Generation & Sales Automation
+
+- Integrated **Meta Ads, Google Ads, Reddit, Instagram, and other lead-source APIs** to capture leads and push them into the CRM automatically
+- Built reusable **messaging templates** and automated customer texting workflows
+- Implemented **automated dialing** and **automated call answering** for faster lead follow-up
+- Routed qualified, real customers to the appropriate **sales representatives** for live conversations
+- Integrated **Google Maps** and **Google Calendar** into CRM workflows
+- Integrated **Microsoft Outlook** and **Microsoft Entra** for workplace communication, identity, and access workflows
+- Implemented **branded calling** so customers can recognize the business when receiving calls
+- Connected advertising, CRM, messaging, calendar, identity, and telephony systems into end-to-end customer-acquisition workflows
+
+### AI-Powered Telephony SaaS
+
+- Built **AWT Phone**, a multi-tenant cloud telephony platform with an AI receptionist, automated call transcription, browser WebRTC calling, two-way SMS, team chat, smart IVR routing, and metered billing
 
 ## 🛠️ Tech Stack
 
@@ -38,6 +56,10 @@
 **Mobile & Tools**
 
 <img src="https://skillicons.dev/icons?i=flutter,git,github,vscode,postman&theme=dark&perline=5" alt="Flutter, Git, GitHub, VS Code, Postman" />
+
+**CRM & Business Integrations**
+
+Meta Ads API · Google Ads API · Reddit API · Instagram API · Google Maps · Google Calendar · Microsoft Outlook · Microsoft Entra · Telnyx · Stripe · WebRTC · Branded Calling
 
 </div>
 
