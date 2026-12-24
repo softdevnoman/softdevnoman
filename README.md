@@ -17,7 +17,7 @@
 ## 👋 About Me
 
 - 💻 **Full Stack Developer** with **2+ years** of experience building production SaaS products
-- ☎️ Built **AWT Phone**, an AI-powered multi-tenant cloud telephony platform with an **AI receptionist**, automated call transcription, WebRTC calling, SMS, team chat, and smart IVR routing
+- ☎️ Built **AWT Phone**, an AI-powered multi-tenant cloud telephony platform with an **AI receptionist**, automated call transcription, WebRTC calling, video meetings, branded calling, SMS, team chat, and smart IVR routing
 - 🎯 Built **CRM lead-generation and sales-automation workflows** integrating Meta Ads, Google Ads, Reddit, Instagram, and other lead sources
 - 🤖 Working with **AI/ML** — from AI-powered product features to machine learning and deep learning models in Python
 - 📊 Recent AI/ML work spans **clustering, anomaly detection, NLP, CNN image classification, RNN forecasting, and computer-vision fundamentals**
@@ -39,7 +39,7 @@
 
 ### AI-Powered Telephony SaaS
 
-- Built **AWT Phone**, a multi-tenant cloud telephony platform with an AI receptionist, automated call transcription, browser WebRTC calling, two-way SMS, team chat, smart IVR routing, and metered billing
+- Built **AWT Phone**, a multi-tenant cloud telephony platform with an AI receptionist, automated call transcription, browser WebRTC calling, video meetings, branded calling, two-way SMS, team chat, smart IVR routing, and metered billing
 
 ## 🛠️ Tech Stack
 
@@ -67,7 +67,7 @@ Meta Ads API · Google Ads API · Reddit API · Instagram API · Google Maps · 
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| **[AWT Phone](https://github.com/softdevnoman/AWT-Phone)** | Multi-tenant cloud telephony SaaS replacing legacy PBX systems — browser WebRTC calling, two-way SMS, team chat, smart IVR routing, AI receptionist, and call transcription | Laravel · Telnyx · Flutter · WebRTC · Stripe |
+| **[AWT Phone](https://github.com/softdevnoman/AWT-Phone)** | Multi-tenant cloud telephony SaaS replacing legacy PBX systems — browser WebRTC calling, video meetings, branded calling, two-way SMS, team chat, smart IVR routing, AI receptionist, and call transcription | Laravel · Telnyx · Flutter · WebRTC · Stripe |
 | **[Piko AI](https://github.com/softdevnoman/Piko-AI)** | AI study buddy for Chrome — highlight a question or tricky passage and get a hint or step-by-step explanation right on the page | JavaScript · Chrome Extension · AI |
 | **[Unsupervised Learning Lab](https://github.com/softdevnoman/unsupervised-learning-lab)** | Interactive customer-segmentation lab comparing K-Means, DBSCAN, HDBSCAN, hierarchical clustering, and PCA with a model-comparison dashboard | Python · scikit-learn · HTML · JavaScript |
 | **[News Classifier](https://github.com/softdevnoman/news-classifier)** | Title-only news category classifier blending TF-IDF models with pretrained embeddings — **71.9% accuracy** and **0.687 macro-F1** | Python · scikit-learn · TF-IDF · Embeddings |
