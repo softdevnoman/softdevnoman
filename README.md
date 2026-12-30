@@ -30,13 +30,23 @@
 
 </div>
 
-## 🚀 Featured Project
+## 🚀 Projects
 
-<div align="center">
+### ☎️ AWT Phone
+Multi-tenant cloud telephony SaaS for businesses. Browser calling, video meetings, branded calling, two-way SMS, team chat, smart IVR routing, AI receptionist, and automated call transcription.
+`Laravel` `Telnyx` `WebRTC` `Flutter` `Stripe`
 
-**[Piko AI](https://github.com/softdevnoman/Piko-AI)** — AI study buddy for Chrome. Highlight a question, get a hint or step-by-step explanation.
+### 🎯 CRM Lead Automation
+Captures leads automatically from Meta, Google, Reddit, and Instagram ads into the CRM. Automated texting, dialing, and call answering, with qualified customers routed to sales reps.
+`Laravel` `React` `Vue` `REST APIs`
 
-</div>
+### 🧰 Onsite
+Field-service management platform for managing jobs, teams, and daily operations.
+`Laravel` `React` `Vue` `MySQL`
+
+### 🤖 [Piko AI](https://github.com/softdevnoman/Piko-AI)
+AI study buddy for Chrome. Highlight a question, get a hint or step-by-step explanation.
+`JavaScript` `Chrome Extension`
 
 ## 🐍 Contribution Snake
 
