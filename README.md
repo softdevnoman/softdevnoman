@@ -19,6 +19,7 @@
 - 💻 **Full Stack Developer** with **2+ years** building production SaaS products
 - ☎️ Multi-tenant **telephony systems** — WebRTC calling, video meetings, IVR, SMS
 - 🎯 **CRM automation** — lead capture, messaging, and sales workflows
+- 🤖 **AI / Machine Learning** — NLP, CNN, RNN, clustering, and anomaly detection in Python
 
 ## 🛠️ Tech Stack
 
@@ -47,6 +48,12 @@ Field-service management platform for managing jobs, teams, and daily operations
 ### 🤖 [Piko AI](https://github.com/softdevnoman/Piko-AI)
 AI study buddy for Chrome. Highlight a question, get a hint or step-by-step explanation.
 `JavaScript` `Chrome Extension`
+
+## 🤖 AI / Machine Learning
+
+Experience building ML and deep learning models: text classification with TF-IDF and embeddings, CNN image classification, RNN time-series forecasting, clustering (K-Means, DBSCAN), PCA, and anomaly detection.
+
+`Python` `scikit-learn` `TensorFlow` `Keras` `pandas` `NumPy`
 
 ## 🐍 Contribution Snake
 
