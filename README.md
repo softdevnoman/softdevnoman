@@ -34,18 +34,7 @@
 
 <div align="center">
 
-<a href="https://github.com/softdevnoman/Piko-AI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=softdevnoman&repo=Piko-AI&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Piko AI repository card" /></a>
-
 **[Piko AI](https://github.com/softdevnoman/Piko-AI)** — AI study buddy for Chrome. Highlight a question, get a hint or step-by-step explanation.
-
-</div>
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=softdevnoman&show_icons=true&hide_rank=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38BDF8&icon_color=38BDF8&text_color=c9d1d9" alt="Noman's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=softdevnoman&layout=compact&langs_count=5&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38BDF8&text_color=c9d1d9" alt="Most used languages" />
 
 </div>
 
